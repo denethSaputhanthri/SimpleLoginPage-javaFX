@@ -9,20 +9,20 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="316.0" prefWidth="600.0" style="-fx-background-color: #948979;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.loginFormController">
+<AnchorPane prefHeight="316.0" prefWidth="600.0" style="-fx-background-color: #948979; -fx-background-radius: 2;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.loginFormController">
    <children>
-      <TextField layoutX="363.0" layoutY="176.0" prefHeight="26.0" prefWidth="190.0" promptText="user name" style="-fx-background-color: #DFD0B8;">
+      <TextField fx:id="txtUserName" layoutX="363.0" layoutY="176.0" prefHeight="26.0" prefWidth="190.0" promptText="user name" style="-fx-background-color: #DFD0B8; -fx-background-radius: 25;">
          <font>
             <Font size="13.0" />
          </font>
       </TextField>
-      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="55.0" layoutX="370.0" layoutY="129.0" prefHeight="37.0" prefWidth="172.0" style="-fx-font-weight: 23;" text="Login New" textAlignment="JUSTIFY" textFill="#222831">
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="55.0" layoutX="370.0" layoutY="129.0" prefHeight="37.0" prefWidth="172.0" text="Login New" textAlignment="JUSTIFY" textFill="#222831">
          <font>
             <Font name="KozGoPro-Heavy" size="27.0" />
          </font>
       </Label>
-      <PasswordField layoutX="363.0" layoutY="212.0" prefHeight="27.0" prefWidth="190.0" promptText="password" style="-fx-background-color: #DFD0B8;" />
-      <Button layoutX="409.0" layoutY="265.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="99.0" style="-fx-background-color: #3B4953;" text="login" textFill="#d1cdcd">
+      <PasswordField fx:id="txtPassword" layoutX="363.0" layoutY="212.0" prefHeight="27.0" prefWidth="190.0" promptText="password" style="-fx-background-color: #DFD0B8; -fx-background-radius: 25;" />
+      <Button layoutX="409.0" layoutY="265.0" mnemonicParsing="false" onAction="#btnLoginOnAction" prefHeight="36.0" prefWidth="99.0" style="-fx-background-color: #3B4953; -fx-background-radius: 25;" text="login" textFill="#d1cdcd">
          <font>
             <Font name="System Bold" size="12.0" />
          </font>
